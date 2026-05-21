@@ -1,0 +1,20 @@
+{
+  "etf": {
+    "investment": 1958453.82647,
+    "currentValue": 2117015.42,
+    "totalProfit": 158561.59352999995
+  },
+  "mutualFunds": {
+    "investment": 349982.5,
+    "currentValue": 354064.9,
+    "totalProfit": 4082.4000000000233
+  },
+  "delivery": {
+    "investment": 671380,
+    "currentValue": 665855.1499999999,
+    "totalProfit": -254.3700000000208
+  },
+  "intraday": {
+    "totalProfit": 19052.49
+  }
+}
