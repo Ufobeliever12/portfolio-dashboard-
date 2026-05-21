@@ -275,6 +275,10 @@ st.dataframe(
     hide_index=True
 )
 
+st.caption(
+    "ℹ️ Intraday Algo statistics are tracked from 20 May 2026 onwards."
+)
+
 # =========================
 # PIE CHART
 # =========================
